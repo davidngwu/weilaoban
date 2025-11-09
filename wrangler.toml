@@ -1,0 +1,9 @@
+name = "weilaoban"
+compatibility_date = "2025-11-07"
+# Pages 输出目录
+pages_build_output_dir = "./public"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "weilaoban-db"   # 你的 D1 数据库名
+database_id = "856f08fe-54bb-41c5-9d80-b0569589ccc7"   # 复制 Cloudflare D1 控制台的 ID
